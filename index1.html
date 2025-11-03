@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="app.css"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h1>🔖 Lead Tracker</h1>
+        <div class="stats" id="stats">0 leads saved</div>
+
+        <div class="input-section">
+            <input 
+                id="input-el" 
+                type="text" 
+                placeholder="Enter a URL or note..."
+                aria-label="Lead input"
+            />
+            <div class="button-group">
+                <button id="save-input-btn">💾 Save Input</button>
+                <button id="save-tab-btn">📑 Save Tab</button>
+                <button id="delete-all-btn">🗑️ Delete All</button>
+            </div>
+        </div>
+
+        <div class="search-section">
+            <input 
+                id="search-input" 
+                type="text" 
+                placeholder="🔍 Search leads..."
+                aria-label="Search leads"
+            />
+        </div>
+
+        <ul id="leads-list"></ul>
+    </div>
+    <script src="app.js"></script>
+
+</body>
+</html>
