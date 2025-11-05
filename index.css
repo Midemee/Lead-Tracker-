@@ -23,11 +23,17 @@ button{
     width: 150px;
     border: 1px solid #5f9341;
     font-weight: bold;
+    border: 30px;
 }
 
-#delete{
-    background-color: white;
-    color: #5f9341;
+#save{
+    background-color: cornflowerblue;
+    color: white;
+}
+
+#deleteAll{
+    background-color: red;
+    color: white;
 
 }
 
@@ -43,4 +49,28 @@ li{
 
 a{
     color: #5f9341; 
+}
+
+.notification {
+    background-color: black;
+    color: white;
+    position: fixed;
+    top: 20px;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.deleteEach {
+    background-color:transparent;
+    color: white;
+    height: 30px;
+}
+
+
+li{
+    background-color: gainsboro;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 10px;
 }
